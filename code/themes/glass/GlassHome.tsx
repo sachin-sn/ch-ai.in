@@ -65,7 +65,7 @@ export default function GlassHome({ featured }: { featured: ProjectEntry[] }) {
             Building systems <span className="gl-gradient-text">that hold.</span>
           </h1>
           <p className="gl-hero-sub">
-            Senior full-stack engineer at Oracle &mdash; 12+ years across MERN, ASP.NET, and
+            Lead software engineer at Woodside Energy &mdash; 12+ years across MERN, ASP.NET, and
             cloud-native architecture, shipping secure, accessible, high-performing platforms.
           </p>
           <div className="gl-btn-row">
@@ -106,7 +106,7 @@ export default function GlassHome({ featured }: { featured: ProjectEntry[] }) {
             <b>12+</b> yrs engineering
           </span>
           <span className="gl-float gl-float-b gl-glass">
-            now @ <b>Oracle</b>
+            now @ <b>Woodside Energy</b>
           </span>
           <span className="gl-float gl-float-c gl-glass">
             MERN &middot; .NET &middot; Cloud
@@ -130,6 +130,7 @@ export default function GlassHome({ featured }: { featured: ProjectEntry[] }) {
         <section className="gl-section">
           <GlassReveal as="div" className="gl-bio gl-glass gl-reveal">
             <p className="gl-bio-text">{person.summary}</p>
+            {person.openToWork.enabled && (
             <div className="gl-hire">
               <span className="gl-hire-title">{person.openToWork.headline}</span>
               <p>{person.openToWork.body}</p>
@@ -138,6 +139,7 @@ export default function GlassHome({ featured }: { featured: ProjectEntry[] }) {
                 <Arrow />
               </a>
             </div>
+            )}
           </GlassReveal>
         </section>
 

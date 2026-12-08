@@ -49,7 +49,7 @@ export default function BentoHome({ featured }: { featured: ProjectEntry[] }) {
             Building systems <span>that hold.</span>
           </h1>
           <p className="bn-intro-sub">
-            Senior full-stack engineer at Oracle &mdash; 12+ years across MERN, ASP.NET, and
+            Lead software engineer at Woodside Energy &mdash; 12+ years across MERN, ASP.NET, and
             cloud-native architecture, shipping secure, accessible, high-performing platforms.
           </p>
           <div className="bn-btn-row">
@@ -82,11 +82,13 @@ export default function BentoHome({ featured }: { featured: ProjectEntry[] }) {
           <div>
             <span className="bn-status-line">
               <span className="bn-dot" aria-hidden="true" />
-              {person.openToWork.headline}
+              {person.openToWork.enabled ? person.openToWork.headline : "Lead Engineer, Woodside"}
             </span>
-            <a className="bn-mini-link" href={`mailto:${person.email}`}>
-              Say hello <Arrow />
-            </a>
+            {person.openToWork.enabled && (
+              <a className="bn-mini-link" href={`mailto:${person.email}`}>
+                Say hello <Arrow />
+              </a>
+            )}
           </div>
         </section>
 
