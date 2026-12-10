@@ -73,7 +73,7 @@ export default function MaterialHome({ featured }: { featured: ProjectEntry[] })
               software at scale.
             </h1>
             <p className="m-hero-sub">
-              Senior full-stack engineer at Oracle — 12+ years across MERN, ASP.NET, and
+              Lead software engineer at Woodside Energy — 12+ years across MERN, ASP.NET, and
               cloud-native architecture, shipping secure, accessible, high-performing platforms.
             </p>
             <div className="m-btn-row">
@@ -88,7 +88,7 @@ export default function MaterialHome({ featured }: { featured: ProjectEntry[] })
               </a>
             </div>
             <div className="m-chip-row">
-              <span className="m-chip dot">{person.openToWork.headline}</span>
+              {person.openToWork.enabled && <span className="m-chip dot">{person.openToWork.headline}</span>}
               <span className="m-chip">MERN</span>
               <span className="m-chip">ASP.NET</span>
               <span className="m-chip">Cloud-native</span>
@@ -129,6 +129,7 @@ export default function MaterialHome({ featured }: { featured: ProjectEntry[] })
               <div className="m-bio-quote">&ldquo;</div>
               <p className="m-bio-text">{person.summary}</p>
             </div>
+            {person.openToWork.enabled && (
             <div className="m-banner">
               <div className="m-banner-text">
                 <span className="m-tag">{person.openToWork.headline}</span>
@@ -141,6 +142,7 @@ export default function MaterialHome({ featured }: { featured: ProjectEntry[] })
                 </svg>
               </a>
             </div>
+            )}
           </div>
         </section>
 

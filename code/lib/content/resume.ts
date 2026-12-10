@@ -68,12 +68,24 @@ export const resume = {
   ],
   experience: [
     {
+      id: "woodside",
+      title: "Lead Software Engineer",
+      company: "Woodside Energy, India",
+      location: "Bengaluru, India",
+      start: "2026-11",
+      end: null,
+      description: [
+        "Lead Software Engineer on the Bengaluru engineering team at Woodside Energy.",
+      ],
+      techStack: [],
+    },
+    {
       id: "oracle",
       title: "Senior Member of Technical Staff",
       company: "Oracle",
       location: "Bengaluru, India",
       start: "2025-04",
-      end: null,
+      end: "2026-10",
       description: [
         "Delivered 4 Oracle Cloud plug-in migrations within one year, moving legacy plug-ins to a scalable, accessible and standards-compliant UI architecture.",
         "Develop and enhance core UI components for Oracle Cloud Shell and the UXE Console, a configuration-driven framework that standardises UI development across Oracle Cloud plug-in teams.",

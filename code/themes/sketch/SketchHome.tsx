@@ -87,7 +87,7 @@ export default function SketchHome({ featured }: { featured: ProjectEntry[] }) {
               <span>the whole idea, really</span>
             </div>
             <p className="sk-hero-sub">
-              Senior full-stack engineer at Oracle &mdash; 12+ years across MERN, ASP.NET, and
+              Lead software engineer at Woodside Energy &mdash; 12+ years across MERN, ASP.NET, and
               cloud-native architecture, shipping secure, accessible, high-performing platforms.
             </p>
             <div className="sk-btn-row">
@@ -100,7 +100,7 @@ export default function SketchHome({ featured }: { featured: ProjectEntry[] }) {
               </a>
             </div>
             <div className="sk-chip-row">
-              <span className="sk-chip sk-chip-live">{person.openToWork.headline}</span>
+              {person.openToWork.enabled && <span className="sk-chip sk-chip-live">{person.openToWork.headline}</span>}
               <span className="sk-chip">MERN</span>
               <span className="sk-chip">ASP.NET</span>
               <span className="sk-chip">Cloud-native</span>
@@ -135,7 +135,7 @@ export default function SketchHome({ featured }: { featured: ProjectEntry[] }) {
             <div className="sk-dimension-labels">
               <span><b>12+ yrs</b> engineering</span>
               <span><b>MERN</b> / <b>ASP.NET</b> / <b>Cloud</b></span>
-              <span>now @ <b>Oracle</b></span>
+              <span>now @ <b>Woodside Energy</b></span>
               <span>latest: <b>{featured[0]?.title ?? "coming soon"}</b></span>
             </div>
           </SketchReveal>
@@ -148,6 +148,7 @@ export default function SketchHome({ featured }: { featured: ProjectEntry[] }) {
           <SketchReveal as="p" className="sk-bio-text sk-reveal">
             {person.summary}
           </SketchReveal>
+          {person.openToWork.enabled && (
           <SketchReveal as="div" className="sk-sticky sk-sticky-yellow sk-reveal" style={{ transitionDelay: "0.15s" }}>
             <span className="sk-tape sk-tape-top" aria-hidden="true" />
             <span className="sk-sticky-title">{person.openToWork.headline}!</span>
@@ -156,6 +157,7 @@ export default function SketchHome({ featured }: { featured: ProjectEntry[] }) {
               email me <Arrow />
             </a>
           </SketchReveal>
+          )}
         </section>
 
         {/* ---------------- writing ---------------- */}

@@ -93,7 +93,7 @@ export default function SwissHome({ featured }: { featured: ProjectEntry[] }) {
           <div className="sw-col-4 sw-info">
             <span className="sw-info-label">Profile</span>
             <p>
-              Senior full-stack engineer at Oracle. 12+ years across MERN, ASP.NET and cloud-native
+              Lead software engineer at Woodside Energy. 12+ years across MERN, ASP.NET and cloud-native
               architecture, shipping secure, accessible, high-performing platforms.
             </p>
           </div>
@@ -101,11 +101,15 @@ export default function SwissHome({ featured }: { featured: ProjectEntry[] }) {
             <span className="sw-info-label">Status</span>
             <p>
               <span className="sw-square" aria-hidden="true" />
-              {person.openToWork.headline}. {person.openToWork.body}
+              {person.openToWork.enabled
+                ? `${person.openToWork.headline}. ${person.openToWork.body}`
+                : "Lead Software Engineer, Woodside Energy."}
             </p>
-            <a className="sw-btn" href={`mailto:${person.email}`}>
-              Get in touch <Arrow />
-            </a>
+            {person.openToWork.enabled && (
+              <a className="sw-btn" href={`mailto:${person.email}`}>
+                Get in touch <Arrow />
+              </a>
+            )}
           </div>
           <nav className="sw-col-4 sw-info" aria-label="On this page">
             <span className="sw-info-label">Index</span>

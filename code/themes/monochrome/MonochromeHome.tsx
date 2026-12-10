@@ -27,7 +27,7 @@ export default function MonochromeHome({ featured }: { featured: ProjectEntry[] 
               that hold.
             </h1>
             <p className="mo-hero-sub">
-              Senior full-stack engineer at Oracle — 12+ years across MERN, ASP.NET, and
+              Lead software engineer at Woodside Energy — 12+ years across MERN, ASP.NET, and
               cloud-native architecture, shipping secure, accessible, high-performing platforms.
             </p>
             <div className="mo-btn-row">
@@ -42,7 +42,7 @@ export default function MonochromeHome({ featured }: { featured: ProjectEntry[] 
               </a>
             </div>
             <div className="mo-chip-row">
-              <span className="mo-chip dot">{person.openToWork.headline}</span>
+              {person.openToWork.enabled && <span className="mo-chip dot">{person.openToWork.headline}</span>}
               <span className="mo-chip">MERN</span>
               <span className="mo-chip">ASP.NET</span>
               <span className="mo-chip">Cloud-native</span>
@@ -74,7 +74,7 @@ export default function MonochromeHome({ featured }: { featured: ProjectEntry[] 
               <b>MERN</b> / <b>ASP.NET</b> / <b>Cloud</b>
             </span>
             <span>
-              Currently: <b>Oracle</b>
+              Currently: <b>Woodside Energy</b>
             </span>
             <span>
               Latest post: <b>{featured[0]?.title ?? "coming soon"}</b>
@@ -88,6 +88,7 @@ export default function MonochromeHome({ featured }: { featured: ProjectEntry[] 
           <MonoReveal as="p" className="mo-bio-text mo-reveal">
             {person.summary}
           </MonoReveal>
+          {person.openToWork.enabled && (
           <MonoReveal as="div" className="mo-banner mo-reveal" style={{ transitionDelay: "0.1s" }}>
             <div className="mo-banner-text">
               <span className="mo-tag">{person.openToWork.headline}</span>
@@ -100,6 +101,7 @@ export default function MonochromeHome({ featured }: { featured: ProjectEntry[] 
               </svg>
             </a>
           </MonoReveal>
+          )}
         </section>
 
         <section className="mo-section" id="projects">

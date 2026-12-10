@@ -57,15 +57,17 @@ export default function ClayHome({ featured }: { featured: ProjectEntry[] }) {
       <header className="cl-hero" ref={heroRef}>
         <div className="mx-auto max-w-5xl px-6 cl-hero-grid">
           <ClayReveal as="div" className="cl-hero-copy cl-stagger">
-            <span className="cl-badge cl-clay">
-              <span className="cl-live" aria-hidden="true" />
-              {person.openToWork.headline}
-            </span>
+            {person.openToWork.enabled && (
+              <span className="cl-badge cl-clay">
+                <span className="cl-live" aria-hidden="true" />
+                {person.openToWork.headline}
+              </span>
+            )}
             <h1 className="cl-hero-title">
               Building systems <span className="cl-puffy">that hold.</span>
             </h1>
             <p className="cl-hero-sub">
-              Senior full-stack engineer at Oracle &mdash; 12+ years across MERN, ASP.NET, and
+              Lead software engineer at Woodside Energy &mdash; 12+ years across MERN, ASP.NET, and
               cloud-native architecture, shipping secure, accessible, high-performing platforms.
             </p>
             <div className="cl-btn-row">
@@ -121,7 +123,7 @@ export default function ClayHome({ featured }: { featured: ProjectEntry[] }) {
                 <span>years building</span>
               </div>
               <div className="cl-stat cl-clay cl-tone-mint">
-                <b>Oracle</b>
+                <b>Woodside Energy</b>
                 <span>right now</span>
               </div>
               <a className="cl-btn cl-btn-primary cl-btn-block" href={`mailto:${person.email}`}>

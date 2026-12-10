@@ -56,7 +56,7 @@ export default function MagazineHome({ featured }: { featured: ProjectEntry[] })
                 <li>
                   <a href="#career">
                     <span className="mag-t-label">
-                      Currently: Oracle Cloud Shell &amp; UXE Console
+                      Currently: Lead Software Engineer, Woodside Energy
                     </span>
                     <span className="mag-t-tag">Now</span>
                   </a>
@@ -99,6 +99,7 @@ export default function MagazineHome({ featured }: { featured: ProjectEntry[] })
       </Reveal>
 
       <div className="mx-auto max-w-5xl px-6">
+        {person.openToWork.enabled && (
         <Reveal className="mag-callout">
           <div className="mag-stamp">{person.openToWork.headline}</div>
           <p>{person.openToWork.body}</p>
@@ -106,6 +107,7 @@ export default function MagazineHome({ featured }: { featured: ProjectEntry[] })
             {person.email} →
           </a>
         </Reveal>
+        )}
 
         <Reveal as="section" className="mag-block" id="projects">
           <div className="mag-section-head">

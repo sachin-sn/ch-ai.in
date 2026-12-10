@@ -11,7 +11,7 @@ export const person = {
   title:
     "Senior Full Stack Engineer — Enterprise Cloud Solutions, Technical Leadership, Architecture & UI Modernization",
   summary:
-    "Senior full-stack engineer at Oracle, enhancing user experience and managing UI components across the Oracle Cloud ecosystem while leading plugin-migration modernization — twelve-plus years across MERN, ASP.NET, and cloud-native architecture, shipping secure, accessible, high-performing platforms.",
+    "Lead software engineer at Woodside Energy, with a track record of application modernization — twelve-plus years across MERN, ASP.NET, and cloud-native architecture, shipping secure, accessible, high-performing platforms.",
   email: "hello@ch-ai.in",
   links: {
     github: "https://github.com/sachin-sn",
@@ -19,6 +19,8 @@ export const person = {
   },
   location: "Bengaluru, India",
   openToWork: {
+    // Flip to true to show the "open to work" chips, banners and email CTAs again.
+    enabled: false,
     headline: "Open to new roles",
     body: "Looking for fullstack or backend-leaning engineering work. Happy to talk.",
   },
@@ -37,13 +39,25 @@ export type ExperienceEntry = {
 
 export const experience: ExperienceEntry[] = [
   {
+    id: "woodside",
+    role: "Lead Software Engineer",
+    company: "Woodside Energy, India",
+    start: "Nov 2026",
+    end: "Present",
+    yearLabel: "2026",
+    yearSub: "PRESENT",
+    highlights: [
+      "Lead Software Engineer on the Bengaluru engineering team at Woodside Energy",
+    ],
+  },
+  {
     id: "oracle",
     role: "Senior Member of Technical Staff",
     company: "Oracle",
     start: "Apr 2025",
-    end: "Present",
+    end: "Oct 2026",
     yearLabel: "2025",
-    yearSub: "PRESENT",
+    yearSub: "–2026",
     highlights: [
       "Core UI for Oracle Cloud Shell and the UXE Console, a config-driven framework standardizing UI across plug-in teams",
       "4 plug-in migrations delivered in one year; UI responsiveness up 20–30%",

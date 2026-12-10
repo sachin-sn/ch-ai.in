@@ -81,9 +81,9 @@ export default function PixelHome({ featured }: { featured: ProjectEntry[] }) {
               END TO END.
             </h1>
             <p className="px-hero-sub">
-              Senior full-stack engineer at Oracle — 12+ years across MERN, ASP.NET &amp;
-              cloud-native architecture. Currently shipping the Oracle Cloud Shell &amp; UXE
-              Console.
+              Lead software engineer at Woodside Energy — 12+ years across MERN, ASP.NET &amp;
+              cloud-native architecture. Currently leading engineering work at Woodside
+              Energy, India.
             </p>
             <a className="px-press-start" href="#projects">
               <svg className="px-icon">
@@ -117,6 +117,7 @@ export default function PixelHome({ featured }: { featured: ProjectEntry[] }) {
             <div className="px-dialogue-tail"></div>
           </div>
 
+          {person.openToWork.enabled && (
           <div className="px-quest-banner">
             <div>
               <span className="px-tag">NEW QUEST AVAILABLE</span>
@@ -128,6 +129,7 @@ export default function PixelHome({ featured }: { featured: ProjectEntry[] }) {
               PRESS A TO EMAIL →
             </a>
           </div>
+          )}
         </section>
 
         <section className="px-section" id="projects">
